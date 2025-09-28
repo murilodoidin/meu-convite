@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Perfil de ContentPlicity</title>
+
+  <!-- Open Graph para Discord / redes sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Perfil de ContentPlicity" />
+  <meta property="og:description" content="ContentPlicity é uma das milhões de pessoas criando e explorando as possibilidades infinitas da Roblox. Junte-se a ContentPlicity na Roblox e explorem juntos!" />
+  <meta property="og:url" content="https://www.roblox.com/pt/users/281067108/profile" />
+  <!-- Substitua a URL abaixo pela imagem de avatar (pode ser um link público) -->
+  <meta property="og:image" content="https://trabalho-exemplo.com/avatar_contentplicity.png" />
+  <meta property="og:site_name" content="Roblox" />
+
+  <!-- Redireciona para o link do servidor VIP -->
+  <meta http-equiv="refresh" content="1;url=https://www.roblox.com/share?code=bcd0762ce4205c4983a60deb3a03c41d&type=Servers" />
+  <link rel="canonical" href="https://www.roblox.com/pt/users/281067108/profile" />
+</head>
+<body>
+  <p>Redirecionando para o servidor VIP... Se não redirecionar automaticamente, <a href="https://www.roblox.com/share?code=bcd0762ce4205c4983a60deb3a03c41d&type=Servers">clique aqui</a>.</p>
+</body>
+</html>
